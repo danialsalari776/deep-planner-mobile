@@ -1,0 +1,15 @@
+{
+  "name": "Deep Planner",
+  "short_name": "Deep Planner",
+  "description": "تقویم و نمایش برنامه‌های روزانه Deep Planner",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f8",
+  "theme_color": "#10283d",
+  "icons": [
+    {"src":"logo.webp","sizes":"300x300","type":"image/webp","purpose":"any"}
+  ]
+}
